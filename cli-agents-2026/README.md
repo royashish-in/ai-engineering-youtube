@@ -5,7 +5,9 @@ Verified reference notes (Dec 25, 2026) comparing:
 - **OpenAI Codex CLI** `0.180.0` (`codex exec --effort` FinOps control, `/export` transcripts, Bedrock/Vertex support)
 - **GitHub Copilot CLI** `v1.0.129 GA` (`/add-dir <dir> --save` persistent multi-repo folder access, multi-account sandbox preservation)
 
-Related Short: **https://youtube.com/shorts/OK51BJlCJWw**
+Related Videos:
+- **Full Architecture Breakdown:** https://youtu.be/jMftS7ZbOjM
+- **CLI Showdown Short:** https://youtube.com/shorts/OK51BJlCJWw
 
 ## Quick Commands
 
