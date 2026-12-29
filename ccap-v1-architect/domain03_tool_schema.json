@@ -1,0 +1,19 @@
+{
+  "name": "get_invoice_status",
+  "description": "Fetch read-only invoice status for the authenticated user.",
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "invoice_id": {
+        "type": "string",
+        "pattern": "^INV-[0-9]{6}$"
+      },
+      "include_line_items": {
+        "type": "boolean",
+        "default": false
+      }
+    },
+    "required": ["invoice_id"],
+    "additionalProperties": false
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "graphs": {
+    "agent": "./ep06_langgraph_router.py:app"
+  },
+  "env": ".env"
+}
