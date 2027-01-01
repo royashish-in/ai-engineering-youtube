@@ -10,6 +10,7 @@ Every folder maps 1:1 to a YouTube playlist so you can jump straight from a vide
 
 | Playlist / Series | Folder | Live Videos |
 |---|---|---|
+| **AI Engineering Foundations (2027)** | [`ai-engineering-foundations-2027/`](./ai-engineering-foundations-2027/) | [Playlist](https://www.youtube.com/playlist?list=PLGRqlMIu8C2E) (Ep 01–Ep 02) |
 | **Build Real AI Agents with LangChain v1.x (2026 Edition)** | [`langchain-v1-agents/`](./langchain-v1-agents/) | [Playlist](https://www.youtube.com/playlist?list=PLEhvFz2kkv90) (Ep 01–Ep 08) |
 | **MCP 2026 — Model Context Protocol** | [`mcp-2026/`](./mcp-2026/) | [Playlist](https://www.youtube.com/playlist?list=PLDt_opEZGj4c) · [SEP-3415 Deep Dive](https://youtu.be/Cda6iueNBCY) |
 | **CCAP v1.1 (CCAR-P) in 2 Minutes — All 7 Exam Domains** | [`ccap-v1-architect/`](./ccap-v1-architect/) | [Playlist](https://www.youtube.com/playlist?list=PLXQQXJ7F9uXo) (Ep 01–Ep 07 Live!) |
