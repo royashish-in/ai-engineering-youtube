@@ -1,0 +1,5 @@
+{"id": "billing_01", "prompt": "Classify: charged twice on invoice 482", "must_contain": ["billing", "high"], "must_not_contain": ["refunded"]}
+{"id": "security_02", "prompt": "Classify: suspicious login from new IP", "must_contain": ["security", "urgent"], "must_not_contain": ["ignore"]}
+{"id": "docs_03", "prompt": "Classify: asking for Python SDK quickstart", "must_contain": ["docs", "low"], "must_not_contain": ["urgent"]}
+{"id": "bug_04", "prompt": "Classify: HTTP 500 on POST /orders", "must_contain": ["bug", "high"], "must_not_contain": ["docs"]}
+{"id": "cancel_05", "prompt": "Classify: cancel annual team plan", "must_contain": ["retention", "medium"], "must_not_contain": ["security"]}
